@@ -1,0 +1,22 @@
+MergeTool Excel release manifest
+created_at=2026-07-17 22:00:12
+release_name=MergeToolExcel_V32_autoswich_WM
+
+[exe]
+gui=MergeToolGUI.exe size=10224025
+main=merge_main_excel_release.exe size=327725341
+text_viewer=ConflictViewer.exe size=10223666
+excel_viewer=ExcelDiffViewer.exe size=10231913
+
+[notes]
+- Excel release branch / 4 exe package
+- GUI: merge_gui_excel_release.py
+- Main: merge_main_excel_release.py
+- Text Conflict Viewer: ConflictViewer.exe
+- Excel Diff Viewer: ExcelDiffViewer.exe
+- Do not copy ConflictViewer.exe and ExcelDiffViewer.exe from each other; they are different tools.
+
+[important]
+- ConflictViewer.exe is the text conflict viewer.
+- ExcelDiffViewer.exe is the Excel diff/conflict viewer.
+- Do not create either viewer by copying the other exe.
